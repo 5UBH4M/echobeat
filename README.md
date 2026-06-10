@@ -2,6 +2,20 @@
 
 A modern, offline-first local music player for Flutter built with Material 3 design, featuring comprehensive music library management, playlists, favorites, and background playback support.
 
+## 📸 Screenshots
+
+| Home | Player |
+|------|---------|
+| ![](screenshots/home.png) | ![](screenshots/player.png) |
+
+| Playlist | Favorites |
+|-----------|-----------|
+| ![](screenshots/playlist.png) | ![](screenshots/favorites.png) |
+
+| Search | Settings |
+|---------|---------|
+| ![](screenshots/search.png) | ![](screenshots/settings.png) |
+
 ## Features
 
 ### 🎵 Music Library
